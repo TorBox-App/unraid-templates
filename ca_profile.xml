@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Maintainer>
-  <Icon>https://torbox.app/logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/TorBox-App/unraid-templates/main/images/maintainer-icon.png</Icon>
   <Profile>
     Official TorBox CA Profile for TorBox Docker Apps on Unraid!
   </Profile>
